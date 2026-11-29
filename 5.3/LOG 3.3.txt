@@ -452,6 +452,10 @@ Random Spirals
 
 Bounding Box Falloff
 -Each Instance mode need capture before realize instance.
+
+G_Set UDIM UVMap
+-support tile step for book pages like.
+-update tooltips...
 ****************************************************************************************************
 The Newest Test Demo Tree: ZG_20
 To Do:
