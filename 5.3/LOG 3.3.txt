@@ -470,6 +470,14 @@ G_Set UDIM UVMap
 Shift Cyclic Start
 -support randomness using capture on curve
 -fix negative range issue.
+
+**Removal Decimal Shift in Shader
+	-since rarely discussed in tutorial.
+-random value
+-flowery mask
+-Gradient Propagate
+-sin function Amp
+-separate RGB
 ****************************************************************************************************
 The Newest Test Demo Tree: ZG_20
 To Do:
