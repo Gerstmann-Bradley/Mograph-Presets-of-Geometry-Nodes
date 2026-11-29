@@ -456,6 +456,20 @@ Bounding Box Falloff
 G_Set UDIM UVMap
 -support tile step for book pages like.
 -update tooltips...
+
+**Removal Decimal Shift
+	-this time for new nodes
+-Arc
+-semi-sphere
+-camera wiggler
+-cloud generator
+-points distribute
+	-was only the points preview radius.
+-simple blind
+
+Shift Cyclic Start
+-support randomness using capture on curve
+-fix negative range issue.
 ****************************************************************************************************
 The Newest Test Demo Tree: ZG_20
 To Do:
