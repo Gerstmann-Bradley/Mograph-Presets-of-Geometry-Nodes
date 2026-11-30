@@ -478,6 +478,17 @@ Shift Cyclic Start
 -Gradient Propagate
 -sin function Amp
 -separate RGB
+
+S_Random Value
+-change default value for abs variance to 0.5 inof 5
+
+Remove: Vector Displacem
+-proven it's not surperior than vector noise.
+
+Add: Get Vector Axis
+
+UV Edge Gradient
+-add UVL option.
 ****************************************************************************************************
 The Newest Test Demo Tree: ZG_20
 To Do:
