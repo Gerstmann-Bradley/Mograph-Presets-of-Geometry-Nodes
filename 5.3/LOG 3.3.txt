@@ -508,6 +508,21 @@ S_Random Color
 Vector Noise
 -use S_musgrave texture to replace built-in noise texture.
 -add custom texture option.
+
+S_Time Info
+-add math snap function inside.
+-add RPI inside.
+
+G_Time Info
+-add random value inside
+
+Snap Function
+-add option to synchronize increment
+	-to make it real snap funciton.
+
+Motion Variance
+-start variance rumnant still exist
+	-fix start variance completely.
 ****************************************************************************************************
 The Newest Test Demo Tree: ZG_20
 To Do:
