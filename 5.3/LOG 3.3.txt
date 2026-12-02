@@ -491,6 +491,23 @@ UV Edge Gradient
 -add UVL option.
 
 Remove: S_Value Precision
+
+Musgrave
+-renamed: Musgrave Texture
+-fix add Implicit Coordinate
+
+Vector Seed
+-add implicit coordinate
+
+S_Translate Position
+-add seed in RPI, tested ok.
+
+S_Random Color
+-fixed issue caused by removing decimal shift in %.
+
+Vector Noise
+-use S_musgrave texture to replace built-in noise texture.
+-add custom texture option.
 ****************************************************************************************************
 The Newest Test Demo Tree: ZG_20
 To Do:
