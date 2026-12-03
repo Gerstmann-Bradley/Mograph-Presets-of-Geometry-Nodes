@@ -527,6 +527,9 @@ Motion Variance
 S_Time Info
 S_Translate Position
 -exposes Seed
+
+Polar Coordinate
+-add height for displacement
 ****************************************************************************************************
 The Newest Test Demo Tree: ZG_20
 To Do:
