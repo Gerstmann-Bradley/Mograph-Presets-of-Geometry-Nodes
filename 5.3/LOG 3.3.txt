@@ -523,6 +523,10 @@ Snap Function
 Motion Variance
 -start variance rumnant still exist
 	-fix start variance completely.
+
+S_Time Info
+S_Translate Position
+-exposes Seed
 ****************************************************************************************************
 The Newest Test Demo Tree: ZG_20
 To Do:
